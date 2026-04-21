@@ -1,0 +1,410 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* LOGIN */
+
+.login-body{
+  height:100vh;
+  background:#0f172a;
+}
+
+.login-container{
+  display:flex;
+  height:100%;
+  align-items:center;
+  justify-content:center;
+  gap:0;
+}
+
+.login-left{
+  width:50%;
+  height:100%;
+  background:url('img/fondo.jpg') center/cover no-repeat;
+  position:relative;
+}
+
+.overlay{
+  background:rgba(0,0,0,0.5);
+  height:100%;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:50px;
+}
+
+.login-box{
+  width:350px;
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 0 30px rgba(0, 255, 136, 0.5);
+}
+
+.login-box h2{
+  margin-bottom:20px;
+  color:#00FF88;
+  text-shadow:0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.login-box input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:2px solid #00FF88;
+  background:#f0fffa;
+  color:#1e293b;
+  transition:all 0.3s ease;
+}
+
+.login-box input:focus{
+  outline:none;
+  border-color:#FF00FF;
+  box-shadow:0 0 15px rgba(255, 0, 255, 0.5);
+}
+
+.login-box input::placeholder{
+  color:#00FF88;
+}
+
+.login-box button{
+  width:100%;
+  padding:12px;
+  background:linear-gradient(135deg, #00FF88, #00FFFF);
+  color:#1e293b;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  margin-top:10px;
+  transition:all 0.3s ease;
+  box-shadow:0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+.login-box button:hover{
+  box-shadow:0 0 25px rgba(0, 255, 136, 0.8), 0 0 15px rgba(255, 0, 255, 0.5);
+  transform:translateY(-2px);
+}
+
+.login-link{
+  text-align:center;
+  margin-top:20px;
+  padding-top:20px;
+  border-top:1px solid #00FF88;
+}
+
+.login-link p{
+  color:#666;
+  font-size:14px;
+}
+
+.login-link a{
+  color:#00FF88;
+  text-decoration:none;
+  font-weight:bold;
+  transition:all 0.3s ease;
+}
+
+.login-link a:hover{
+  color:#FF00FF;
+  text-shadow:0 0 10px rgba(255, 0, 255, 0.5);
+}
+
+.registro-box{
+  width:400px;
+  max-height:85vh;
+  overflow-y:auto;
+}
+
+/* GUÍA DE INSTALACIÓN */
+.guia-contenedor{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  max-width:900px;
+}
+
+.guia-seccion{
+  margin-bottom:30px;
+  padding-bottom:20px;
+  border-bottom:2px solid #00FF88;
+}
+
+.guia-seccion:last-child{
+  border-bottom:none;
+}
+
+.guia-seccion h2{
+  color:#1e293b;
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+.guia-items{
+  margin-left:20px;
+}
+
+.guia-item{
+  margin:12px 0;
+  padding:12px;
+  background:#f8f9fa;
+  border-left:4px solid #00FF88;
+  border-radius:4px;
+  line-height:1.6;
+}
+
+.guia-item strong{
+  color:#00FF88;
+}
+
+.guia-item.codigo{
+  background:#1e293b;
+  color:#00FF88;
+  font-family:'Courier New', monospace;
+  font-size:13px;
+  border-left-color:#FF00FF;
+  white-space:pre;
+  overflow-x:auto;
+}
+
+/* FORMULARIO DE REGISTRO */
+.formulario-contenedor{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  max-width:700px;
+  box-shadow:0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+.formulario-registro{
+  display:flex;
+  flex-direction:column;
+}
+
+.formulario-grupo{
+  margin-bottom:20px;
+  display:flex;
+  flex-direction:column;
+}
+
+.formulario-grupo label{
+  margin-bottom:8px;
+  font-weight:bold;
+  color:#1e293b;
+}
+
+.formulario-grupo input,
+.formulario-grupo select,
+.formulario-grupo textarea{
+  padding:12px;
+  border:2px solid #00FF88;
+  border-radius:8px;
+  background:#f8f9fa;
+  color:#1e293b;
+  font-size:14px;
+  transition:all 0.3s ease;
+  font-family:'Segoe UI', sans-serif;
+}
+
+.formulario-grupo input:focus,
+.formulario-grupo select:focus,
+.formulario-grupo textarea:focus{
+  outline:none;
+  border-color:#FF00FF;
+  box-shadow:0 0 15px rgba(255, 0, 255, 0.5);
+  background:white;
+}
+
+.formulario-grupo textarea{
+  resize:vertical;
+  min-height:100px;
+}
+
+.formulario-fila{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.formulario-acciones{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-top:20px;
+}
+
+.btn-guardar,
+.btn-limpiar{
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:16px;
+  transition:all 0.3s ease;
+}
+
+.btn-guardar{
+  background:linear-gradient(135deg, #00FF88, #00FFFF);
+  color:#1e293b;
+  box-shadow:0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+.btn-guardar:hover{
+  box-shadow:0 0 25px rgba(0, 255, 136, 0.8), 0 0 15px rgba(255, 0, 255, 0.5);
+  transform:translateY(-2px);
+}
+
+.btn-limpiar{
+  background:#94a3b8;
+  color:white;
+}
+
+.btn-limpiar:hover{
+  background:#64748b;
+}
+
+/* DASHBOARD */
+
+.container{
+  display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:230px;
+  height:100vh;
+  background:#1e293b;
+  color:white;
+  padding:20px;
+}
+
+.sidebar h2{
+  margin-bottom:20px;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar li{
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+
+.sidebar li a{
+  color:white;
+  text-decoration:none;
+  display:block;
+}
+
+.sidebar li:hover{
+  background:#334155;
+}
+
+.sidebar .active{
+  background:#00FF88;
+  color:#1e293b;
+  font-weight:bold;
+  box-shadow:0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.sidebar .active a{
+  color:#1e293b;
+}
+
+/* MAIN */
+main{
+  flex:1;
+  padding:20px;
+  background:#f1f5f9;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  gap:20px;
+  margin:20px 0;
+}
+
+.card{
+  flex:1;
+  background:white;
+  padding:20px;
+  border-radius:12px;
+}
+
+.card h2{
+  margin-top:10px;
+}
+
+.card.warning{
+  border:2px solid orange;
+}
+
+/* TABLA */
+.tabla{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:12px;
+  border-bottom:1px solid #eee;
+  text-align:left;
+}
+
+th{
+  background:#1e293b;
+  color:white;
+  font-weight:bold;
+}
+
+table tr:hover{
+  background:#f0f9ff;
+}
+
+/* ESTADOS */
+.estado{
+  font-weight:bold;
+}
+
+.reparacion{
+  color:blue;
+}
+
+.danado{
+  color:red;
+}
+
+.status-good{
+  background:#00FF88;
+  color:#1e293b;
+  padding:6px 12px;
+  border-radius:6px;
+  font-weight:bold;
+  box-shadow:0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.status-warning{
+  background:#FFB800;
+  color:#1e293b;
+  padding:6px 12px;
+  border-radius:6px;
+  font-weight:bold;
+  box-shadow:0 0 10px rgba(255, 184, 0, 0.3);
+}

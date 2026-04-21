@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content=""witdth=device-width, user-scalable=no, initial-scalable=1.0, 
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>JuanSport</title>
+<meta name ="description" content ="Sistema de inventario para una tienda deportiva">
+<meta name ="keywords" content="Sistema, inventario,tienda,deportiva">
+<meta name ="author" content="Juan Miguel C - Juandrib">
+<link rel  ="shortcut icon" href ="img/icon.png" type="img/png" size ="16x16">
+<link rel  ="stylesheet" href="css/Stylesheet.css" type="text/css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>SportStock Pro</h2>
+
+    <ul>
+      <li class="active"><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="inventario.html">Inventario</a></li>
+      <li><a href="registro-articulo.html">Registrar Artículo</a></li>
+      <li><a href="guia-instalacion.html">Guía de Instalación</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenido -->
+  <main>
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+      <div class="card">
+        <p>Total Artículos</p>
+        <h2>10</h2>
+      </div>
+
+      <div class="card">
+        <p>Valor Inventario</p>
+        <h2>$12.980.000</h2>
+      </div>
+
+      <div class="card warning">
+        <p>Stock Bajo</p>
+        <h2>1</h2>
+      </div>
+
+      <div class="card">
+        <p>Categorías</p>
+        <h2>9</h2>
+      </div>
+    </div>
+
+    <!-- TABLA -->
+    <div class="tabla">
+      <h2>Inventario</h2>
+
+      <table>
+        <tr>
+          <th>Código</th>
+          <th>Nombre</th>
+          <th>Categoría</th>
+          <th>Cantidad</th>
+          <th>Precio</th>
+          <th>Estado</th>
+        </tr>
+
+        <tr>
+          <td>CIC-001</td>
+          <td>Bicicleta Estática</td>
+          <td>Ciclismo</td>
+          <td>5</td>
+          <td>$850.000</td>
+          <td class="estado reparacion">En reparación</td>
+        </tr>
+
+        <tr>
+          <td>BOX-001</td>
+          <td>Guantes de Boxeo</td>
+          <td>Boxeo</td>
+          <td>8</td>
+          <td>$95.000</td>
+          <td class="estado danado">Dañado</td>
+        </tr>
+
+      </table>
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
